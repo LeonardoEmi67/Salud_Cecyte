@@ -14,7 +14,7 @@
  * @author  Leonardo Emiliano Moreira Cruz Y OT.
  * @version 1.0
  */
-$conexion = new mysqli("localhost", "root", "", "salud_mental", 3306);
+$conexion = new mysqli("fdb1029.awardspace.net", "4795123_pruebadb", "plantel000001110", "4795123_pruebadb", 3306);
 if ($conexion->connect_error) {
     die("Error de conexión: " . $conexion->connect_error);
 }

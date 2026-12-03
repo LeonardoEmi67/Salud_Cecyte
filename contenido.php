@@ -59,8 +59,8 @@ return [
 
 "sueno-y-habitos" => [
   "titulo" => "Sueño y hábitos",
-  "img1" => "sueño1.jpg",
-  "img2" => "sueño2.jpeg",
+  "img1" => "sueno1.jpg",
+  "img2" => "sueno2.jpeg",
   "intro" => "Dormir bien y mantener hábitos saludables influye directamente en tu estado de ánimo, tu memoria y tu rendimiento.",
   "secciones" => [
     ["¿Por qué importa el sueño?", "Durante el descanso el cerebro ordena lo aprendido y el cuerpo se recupera. Las personas adolescentes necesitan en promedio de 8 a 10 horas de sueño, y dormir poco aumenta el estrés, la irritabilidad y la falta de atención."],

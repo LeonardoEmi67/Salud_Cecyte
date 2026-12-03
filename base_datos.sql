@@ -17,8 +17,7 @@
  * @author  Leonardo Emiliano Moreira Cruz Y OT.
  * @version 1.0
  */
-CREATE DATABASE IF NOT EXISTS salud_mental CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-USE salud_mental;
+
 
 CREATE TABLE IF NOT EXISTS temas (
   id INT AUTO_INCREMENT PRIMARY KEY,
